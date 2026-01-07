@@ -1,0 +1,74 @@
+FOR ARRAYS
+---------------
+-Find duplicates in an array
+-Find the largest three elements in an array
+-Rearrange the array in alternating positive and negative items
+-Move all the negative elements to one side of the array
+-Find the Union and Intersection of the two sorted arrays
+-Write a program to reverse the array (using Loop and Recursion Both)
+-Write a program to sort the array
+-find the missing number in a given integer array of 1 to 100
+-find the largest and smallest number in an unsorted integer array?
+-find all pairs of an integer array whose sum is equal to a given number
+
+
+RANDOM
+------------
+-swap 2 numbers without 3rd variable
+-Prime Number
+-even odd number without conditional statements
+
+STRING
+---------
+-print duplicate characters from a string
+-check if two strings are anagrams of each other
+-string be reversed using recursion
+-count a number of vowels and consonants in a given string
+-find all permutations of a string
+-reverse words in a given sentence(MY NAME IS ALI => YM EMAN SI ILA)
+-given string is a palindrome
+
+=======================================================================================================
+
+OOP
+---------
+Class 
+Structure
+Objects
+4 Pillars of oop with real life example (A Pie)
+Command on Polymorphism (study in detail, both types)
+Interface
+Abstraction
+Constructor and it’s types
+Static variable
+Static Classes
+Diamond Problem
+Inheritance
+
+=======================================================================================================
+
+Design Pattern
+------------------
+singleton, implementation with detail explaination
+singleton in multi threaded environment
+singleton vs static class
+solid pinciples (for safe side study examples too)
+
+=======================================================================================================
+
+Database
+---------
+Keys (All types)
+Indexing (general concept, study types for safeside)
+Normalisation (1NF, 2NF, 3NF, BCNF never asked from me)
+Acid property
+Procedures
+Triggers
+Joins in depth
+Unique vs primary index
+Aggregate Functions
+Union vs UnionAll
+Views
+Delete vs truncate
+
+=======================================================================================================
